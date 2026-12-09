@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I am malemkhomba
 
-<!--
-**malemkhomba/malemkhomba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI software developer and builder.
 
-Here are some ideas to get you started:
+## Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### GitHub AI Agents
+
+A password-protected Flask web app for chatting with CodeOptimizer, BugSleuth, UIDesigner, DocGenius, and TestPilot agents through an OpenAI-compatible API.
+
+[View repository](https://github.com/malemkhomba/GitHub_AI_Portfolio)
+
+## Technologies
+
+- Python and Flask
+- OpenAI-compatible APIs
+- GitHub Actions and Render deployment
