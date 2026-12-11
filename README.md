@@ -2,6 +2,12 @@
 
 AI software developer and builder.
 
+## Public Profile
+
+- [Ksh Malemkhomba public profile](https://malemkhomba.github.io/malemkhomba/)
+- [GitHub profile](https://github.com/malemkhomba)
+- [Public website sitemap](https://malemkhomba.github.io/sitemap.xml)
+
 ## Featured Project
 
 ### GitHub AI Agents
